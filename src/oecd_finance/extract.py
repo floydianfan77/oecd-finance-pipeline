@@ -66,7 +66,7 @@ def save_raw_csv(content: str, raw_dir: Path) -> Path:
 def run_extract(settings: Settings) -> Path:
     started = perf_counter()
     if not settings.api_url.strip():
-        raise ExtractError("OECD API URL is exmpty - set it in .env")
+        raise ExtractError("OECD API URL is empty - set it in .env")
 
     logger.info("extract started")
     url = ensure_csv_format(settings.api_url.strip())
